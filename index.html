@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore how a CPU works through interactive visualizations and simulations.">
+    <title>Inside a CPU - Interactive Explorable</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-links">
+        <a href="#intro">Introduction</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#cycle">Instruction Cycle</a>
+        <a href="#simulator">Simulator</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">AN INTERACTIVE EXPLORABLE</p>
+        <h1>Inside the<br><span>CPU</span></h1>
+        <p class="hero-description">
+            Discover the tiny electronic brain that powers
+            every computer. Explore its components and
+            understand how instructions become actions.
+        </p>
+        <a href="#intro" class="primary-btn">Explore the CPU ↓</a>
+    </div>
+
+    <div class="hero-visual">
+        <div class="chip">
+            <div class="chip-inner">
+                <span>CPU</span>
+                <small>PROCESSOR</small>
+            </div>
+        </div>
+        <div class="chip-ring ring-one"></div>
+        <div class="chip-ring ring-two"></div>
+        <div class="chip-glow"></div>
+    </div>
+</header>
+
+<main>
+
+<section class="section" id="intro">
+    <p class="eyebrow">01 — THE BASICS</p>
+    <h2>What is a CPU?</h2>
+    <p class="section-description">
+        The Central Processing Unit (CPU) is the main
+        processor of a computer. It executes instructions,
+        performs calculations and coordinates operations.
+    </p>
+
+    <div class="highlight-card">
+        <div class="highlight-icon">🧠</div>
+        <div>
+            <h3>The Brain of a Computer</h3>
+            <p>
+                A CPU processes instructions from programs.
+                It works with memory and other components
+                to make your computer function.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section architecture" id="architecture">
+    <p class="eyebrow">02 — CPU ARCHITECTURE</p>
+    <h2>Explore Inside the CPU</h2>
+    <p class="section-description">
+        A CPU contains several important components.
+        Select each component to discover what it does.
+    </p>
+
+    <div class="architecture-layout">
+        <div class="cpu-diagram">
+            <div class="cpu-title">CENTRAL PROCESSING UNIT</div>
+
+            <button class="cpu-part selected" data-part="control">
+                CONTROL UNIT
+            </button>
+
+            <button class="cpu-part" data-part="alu">
+                ALU
+            </button>
+
+            <button class="cpu-part" data-part="registers">
+                REGISTERS
+            </button>
+
+            <div class="cpu-bus">INTERNAL DATA PATH</div>
+        </div>
+
+        <div class="component-info">
+            <p class="eyebrow">COMPONENT DETAILS</p>
+            <h3 id="part-title">Control Unit</h3>
+            <p id="part-description">
+                The Control Unit coordinates CPU operations.
+                It fetches and decodes instructions and directs
+                other components to perform the required tasks.
+            </p>
+            <span class="component-tag" id="part-tag">CONTROL</span>
+        </div>
+    </div>
+</section>
+
+<section class="section cycle-section" id="cycle">
+    <p class="eyebrow">03 — HOW IT WORKS</p>
+    <h2>The Instruction Cycle</h2>
+    <p class="section-description">
+        A CPU repeatedly fetches, decodes and executes
+        instructions. This process is called the
+        Fetch–Decode–Execute cycle.
+    </p>
+
+    <div class="cycle-grid">
+        <article class="cycle-card">
+            <span class="cycle-number">01</span>
+            <div class="cycle-icon">📥</div>
+            <h3>Fetch</h3>
+            <p>
+                The CPU retrieves the next instruction
+                from memory.
+            </p>
+        </article>
+
+        <article class="cycle-card">
+            <span class="cycle-number">02</span>
+            <div class="cycle-icon">🔍</div>
+            <h3>Decode</h3>
+            <p>
+                The Control Unit interprets the instruction
+                and determines what needs to happen.
+            </p>
+        </article>
+
+        <article class="cycle-card">
+            <span class="cycle-number">03</span>
+            <div class="cycle-icon">⚡</div>
+            <h3>Execute</h3>
+            <p>
+                The CPU performs the operation using
+                its internal components.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section memory-section">
+    <p class="eyebrow">04 — MEMORY</p>
+    <h2>CPU and RAM</h2>
+    <p class="section-description">
+        The CPU and RAM work together. RAM temporarily
+        holds programs and data that the CPU needs.
+    </p>
+
+    <div class="memory-diagram">
+        <div class="memory-box">
+            <div class="memory-icon">🧠</div>
+            <h3>CPU</h3>
+            <p>Processes instructions</p>
+        </div>
+
+        <div class="memory-connection">
+            <span>↔</span>
+            <small>DATA TRANSFER</small>
+        </div>
+
+        <div class="memory-box">
+            <div class="memory-icon">💾</div>
+            <h3>RAM</h3>
+            <p>Stores active data</p>
+        </div>
+    </div>
+</section>
+
+<section class="section simulator-section" id="simulator">
+    <p class="eyebrow">05 — HANDS-ON EXPERIENCE</p>
+    <h2>Build Your Own CPU</h2>
+    <p class="section-description">
+        Run a tiny program and watch the CPU fetch,
+        decode and execute each instruction.
+    </p>
+
+    <div class="simulator">
+        <div class="sim-header">
+            <div>
+                <span class="live-dot"></span>
+                CPU SIMULATOR
+            </div>
+            <span class="sim-version">8-BIT EDUCATIONAL MODEL</span>
+        </div>
+
+        <div class="register-grid">
+            <div class="register">
+                <span>PROGRAM COUNTER</span>
+                <strong id="pc">00</strong>
+            </div>
+            <div class="register">
+                <span>INSTRUCTION</span>
+                <strong id="ir">---</strong>
+            </div>
+            <div class="register">
+                <span>ACCUMULATOR</span>
+                <strong id="acc">00</strong>
+            </div>
+        </div>
+
+        <div class="program-area">
+            <h3>PROGRAM MEMORY</h3>
+            <div id="program-list"></div>
+        </div>
+
+        <div class="phase-box">
+            <span>CURRENT PHASE</span>
+            <h3 id="phase">READY</h3>
+            <p id="explanation">
+                Press Next Step to begin executing the program.
+            </p>
+        </div>
+
+        <div class="sim-controls">
+            <button id="next-btn" class="primary-btn">Next Step →</button>
+            <button id="run-btn" class="secondary-btn">Run Program ▶</button>
+            <button id="reset-btn" class="secondary-btn">Reset ↻</button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Explore the technology inside your computer.</p>
+    <p>Built with HTML, CSS & JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
